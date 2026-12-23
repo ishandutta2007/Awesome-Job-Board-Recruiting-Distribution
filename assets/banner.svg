@@ -260,12 +260,12 @@
   
   <!-- Title (FOREGROUND - always visible, never hidden) -->
   <text x="600" y="120" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.5px" fill="url(#titleGradient)" filter="url(#softShadow)">
-    Awesome Job Board & Recruiting Distribution
+    Awesome Job Board &amp; Recruiting Distribution
   </text>
   
   <!-- Subtitle (FOREGROUND - always visible, never hidden) -->
   <text x="600" y="170" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="400" fill="url(#subtitleGradient)" opacity="0.9">
-    Curated SaaS Platforms & Open-Source Projects for Multi-Board Posting, ATS & Self-Hosted Job Boards
+    Curated SaaS Platforms &amp; Open-Source Projects for Multi-Board Posting, ATS &amp; Self-Hosted Job Boards
   </text>
   
   <!-- Decorative accent line under title (foreground) -->
